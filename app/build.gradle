@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.candlescanner.pro'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.candlescanner.pro'
+        minSdk 23
+        targetSdk 35
+        versionCode 2
+        versionName '1.1'
+    }
+}
